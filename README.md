@@ -1,6 +1,6 @@
 # 崔瑞昊 · 个人作品集
 
-在线访问：[crh1381328-code.github.io/portfolio](https://crh1381328-code.github.io/portfolio/)
+在线访问：[wuliiiiiiii.github.io/portfolio](https://wuliiiiiiii.github.io/portfolio/)
 
 数字媒体艺术本科在读（2027 届），方向是 **AIGC 视频创作 / AI 视觉内容制作 / AI 产品经理**，同时做长视频叙事剪辑、AE 动效与商业合作内容。
 
